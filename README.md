@@ -11,4 +11,4 @@ But the most important thing is that we've already achieved the biggest mileston
 **UEFI is working!**
 
 ### Project status
-Check [STATUS.md](STATUS.md) for current development progress, known issues and upcoming milestones.
+Check [STATUS.md](status.md) for current development progress, known issues and upcoming milestones.
