@@ -144,8 +144,8 @@
 | Milestone | Status |
 |---|---|
 | UEFI Initialization | ✅ |
-| Windows Boot Manager | ❌ |
-| Windows Kernel | ❌ |
+| Windows Boot Manager | ✅ |
+| Windows Kernel | ✅ |
 | Windows System Initialization | ❌ |
 | Device Driver Initialization | ❌ |
 | Windows Login Screen | ❌ |
