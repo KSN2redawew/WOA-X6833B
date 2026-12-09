@@ -4,11 +4,7 @@
 
 You've been asking for this for a long time, and here it is!
 
-This is a very early build. The system doesn't even reach OOBE yet.
-
-But the most important thing is that we've already achieved the biggest milestone:
-
-**UEFI is working!**
+This is a very early build.
 
 ### Project status
 Check [STATUS.md](status.md) for current development progress, known issues and upcoming milestones.
