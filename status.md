@@ -15,10 +15,10 @@
 | Feature | Notes | Status |
 |---|---|---|
 | UEFI | Successfully running | ✅ |
-| Windows Boot | Does not reach OOBE | ❌ |
-| Internal Storage | UFS | ❌ |
+| Windows Boot | ✅ |
+| Internal Storage | UFS | ✅ |
 | microSD | Dedicated microSD slot | ❌ |
-| Display | 1080 × 2460, 120Hz | ❌ |
+| Display | 1080 × 2460, 120Hz | ✅ |
 | Touchscreen | Multi-touch | ❌ |
 | GPU | ARM Mali-G57 MC2 | ❌ |
 | GPU Acceleration | Hardware acceleration | ❌ |
@@ -146,10 +146,10 @@
 | UEFI Initialization | ✅ |
 | Windows Boot Manager | ✅ |
 | Windows Kernel | ✅ |
-| Windows System Initialization | ❌ |
-| Device Driver Initialization | ❌ |
+| Windows System Initialization | ✅ |
+| Device Driver Initialization | ✅ |
 | Windows Login Screen | ❌ |
-| OOBE | ❌ |
+| OOBE | ✅ |
 | OOBE Network Selection | ❌ |
 | Cellular Modem Detection | ❌ |
 | SIM Card Detection | ❌ |
