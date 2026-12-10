@@ -15,13 +15,12 @@
 | Feature | Notes | Status |
 |---|---|---|
 | UEFI | Successfully running | ✅ |
-| Windows Boot | ✅ |
+| Windows Boot |  | ✅ |
 | Internal Storage | UFS | ✅ |
 | microSD | Dedicated microSD slot | ❌ |
 | Display | 1080 × 2460, 120Hz | ✅ |
-| Touchscreen | Multi-touch | ❌ |
-| GPU | ARM Mali-G57 MC2 | ❌ |
-| GPU Acceleration | Hardware acceleration | ❌ |
+| Touchscreen | Multi-touch | ✅ |
+| GPU | ARM Mali-G57 MC2 | ✅ |
 | Side Buttons | Volume Up / Down and Power | ❌ |
 | Battery | 5000mAh | ❌ |
 | Charging | Up to 45W | ❌ |
@@ -51,17 +50,17 @@
 
 | Feature | Notes | Status |
 |---|---|---|
-| Display Output | FHD+ 1080 × 2460 | ❌ |
+| Display Output | FHD+ 1080 × 2.460 | ✅ |
 | Refresh Rate | 120Hz | ❌ |
 | Brightness Control | LCD backlight | ❌ |
-| Touchscreen | Touch input | ❌ |
-| Multi-touch | Multi-touch support | ❌ |
+| Touchscreen | Touch input | ✅ |
+| Multi-touch | Multi-touch support | ✅ |
 
 ## GPU
 
 | Feature | Notes | Status |
 |---|---|---|
-| GPU Detection | ARM Mali-G57 MC2 | ❌ |
+| GPU Detection | ARM Mali-G57 MC2 | ✅ |
 | GPU Acceleration | Hardware acceleration | ❌ |
 | Display Acceleration | Graphics rendering | ❌ |
 | DirectX | Windows graphics support | ❌ |
@@ -115,7 +114,7 @@
 
 | Feature | Notes | Status |
 |---|---|---|
-| UFS Storage | 128GB / 256GB variants | ❌ |
+| UFS Storage | 128GB / 256GB variants | ✅ |
 | microSD | External storage | ❌ |
 | Storage Detection | Windows storage driver | ❌ |
 
@@ -148,13 +147,8 @@
 | Windows Kernel | ✅ |
 | Windows System Initialization | ✅ |
 | Device Driver Initialization | ✅ |
-| Windows Login Screen | ❌ |
+| Windows Login Screen | ✅ |
 | OOBE | ✅ |
-| OOBE Network Selection | ❌ |
-| Cellular Modem Detection | ❌ |
-| SIM Card Detection | ❌ |
-| Cellular Network Connection | ❌ |
-
 ---
 
 ## Status Legend
